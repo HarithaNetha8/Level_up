@@ -1,0 +1,66 @@
+body {
+  font-family: Arial;
+  background: #0a1a4f;
+  color: white;
+  text-align: center;
+}
+
+.game-container {
+  width: 60%;
+  margin: auto;
+  margin-top: 40px;
+  padding: 20px;
+  background: #1c2a6d;
+  border-radius: 10px;
+}
+
+.question-box {
+  margin: 20px 0;
+}
+
+.option-btn {
+  display: block;
+  margin: 10px auto;
+  padding: 10px;
+  background: #f0f0f0;
+  color: black;
+  width: 50%;
+  border-radius: 8px;
+  cursor: pointer;
+  border: none;
+}
+
+.option-btn.selected {
+  background-color: gold;
+}
+
+.bulb-container {
+  margin-top: 20px;
+}
+
+.bulb {
+  width: 30px;
+  height: 30px;
+  background: grey;
+  display: inline-block;
+  border-radius: 50%;
+  margin: 5px;
+}
+
+.bulb.on {
+  background: yellow;
+}
+
+.house {
+  margin-top: 20px;
+  width: 100px;
+  height: 100px;
+  background: url('house.png') no-repeat center;
+  background-size: contain;
+  display: inline-block;
+  visibility: hidden;
+}
+
+.hidden {
+  display: none;
+}

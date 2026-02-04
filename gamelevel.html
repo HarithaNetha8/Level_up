@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Level Up Puzzle Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game-container">
+    <h2 id="level-title">Level 1</h2>
+    <div id="timer">Time: <span id="time-left">20</span>s</div>
+
+    <div class="question-box">
+      <p id="question-text">Loading...</p>
+      <div id="options-container"></div>
+    </div>
+
+    <button id="submit-btn" disabled>Submit</button>
+
+    <div class="bulb-container">
+      <span class="bulb" id="bulb-1"></span>
+      <span class="bulb" id="bulb-2"></span>
+      <span class="bulb" id="bulb-3"></span>
+      <span class="bulb" id="bulb-4"></span>
+    </div>
+
+    <div class="house" id="house"></div>
+    <div id="level-complete" class="hidden">🎉 Level Complete! Proceed to next level.</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
