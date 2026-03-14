@@ -55,7 +55,6 @@ This game focuses on improving **logical thinking**, **time management**, and **
 <img width="1352" height="672" alt="Screenshot 2026-02-06 200212" src="https://github.com/user-attachments/assets/22a4153f-3348-45d3-8e1c-6ab71ffe165e" />
 <img width="1338" height="615" alt="Screenshot 2026-02-06 200232" src="https://github.com/user-attachments/assets/d20beeda-6abd-455b-aa8e-8ccadae7377d" />
 
-
 ## 🚀 Future Enhancements
 
 * Add sound effects and animations
